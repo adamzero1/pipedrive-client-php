@@ -242,7 +242,7 @@ class PersonSearchItemItem implements ModelInterface, ArrayAccess, JsonSerializa
      * @param array|null $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['id'] = $data['id'] ?? null;
         $this->container['type'] = $data['type'] ?? null;

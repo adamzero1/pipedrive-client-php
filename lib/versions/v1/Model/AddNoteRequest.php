@@ -257,7 +257,7 @@ class AddNoteRequest implements ModelInterface, ArrayAccess, JsonSerializable
      * @param array|null $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['content'] = $data['content'] ?? null;
         $this->container['lead_id'] = $data['lead_id'] ?? null;

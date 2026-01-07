@@ -202,7 +202,7 @@ class PostPatchGetPerson implements ModelInterface, ArrayAccess, JsonSerializabl
      * @param array|null $data Associated array of property values
      *                      initializing the model
      */
-    public function __construct(array $data = null)
+    public function __construct(?array $data = null)
     {
         $this->container['success'] = $data['success'] ?? null;
         $this->container['data'] = $data['data'] ?? null;

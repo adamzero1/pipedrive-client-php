@@ -70,7 +70,7 @@ class ObjectSerializer
      *
      * @return scalar|object|array<string, mixed>|null serialized form of $data
      */
-    public static function sanitizeForSerialization($data, $type = null, string $format = null)
+    public static function sanitizeForSerialization($data, $type = null, ?string $format = null)
     {
         if (is_scalar($data) || null === $data) {
             return $data;
@@ -268,7 +268,7 @@ class ObjectSerializer
      *
      * @return object|array<mixed>|null a single or an array of $class instances
      */
-    public static function deserialize($data, string $class, array $httpHeaders = null)
+    public static function deserialize($data, string $class, ?array $httpHeaders = null)
     {
         if (null === $data) {
             return null;
